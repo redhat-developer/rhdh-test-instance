@@ -1,0 +1,14 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: rhdh-test-instance
+  title: RHDH Test Instance tooling
+  description: Deploys test instances on OpenShift for pull requests and Test Days. Individual test instances are not cataloged.
+  annotations:
+    github.com/project-slug: redhat-developer/rhdh-test-instance
+    backstage.io/source-location: url:https://github.com/redhat-developer/rhdh-test-instance/
+spec:
+  type: deployment-tooling
+  lifecycle: production
+  owner: group:default/rhdh-plugin-team
+  system: rhdh-environments
